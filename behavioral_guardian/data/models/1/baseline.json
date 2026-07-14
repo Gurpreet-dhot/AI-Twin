@@ -1,0 +1,47 @@
+{
+  "feature_names": [
+    "ks_dwell_mean",
+    "ks_dwell_std",
+    "ks_flight_mean",
+    "ks_flight_std",
+    "ks_wpm",
+    "ks_error_rate",
+    "ms_speed_mean",
+    "ms_speed_std",
+    "ms_click_rate",
+    "ms_idle_ratio",
+    "ap_unique_count",
+    "ap_unknown_flag"
+  ],
+  "mean": {
+    "ks_dwell_mean": 0.0901209633333333,
+    "ks_dwell_std": 0.017569020000000015,
+    "ks_flight_mean": 0.2097160333333334,
+    "ks_flight_std": 0.11547411333333339,
+    "ks_wpm": 54.990200000000016,
+    "ks_error_rate": 0.016161666666666668,
+    "ms_speed_mean": 578.2726333333334,
+    "ms_speed_std": 753.9015666666661,
+    "ms_click_rate": 53.34716666666672,
+    "ms_idle_ratio": 0.17358333333333328,
+    "ap_unique_count": 4.45,
+    "ap_unknown_flag": 0.02666666666666667
+  },
+  "std": {
+    "ks_dwell_mean": 0.006932297912091552,
+    "ks_dwell_std": 0.004280756291389018,
+    "ks_flight_mean": 0.057541645375665855,
+    "ks_flight_std": 0.04023081709353942,
+    "ks_wpm": 12.99887046221068,
+    "ks_error_rate": 0.014212366582975861,
+    "ms_speed_mean": 146.00074698918118,
+    "ms_speed_std": 227.45677976386102,
+    "ms_click_rate": 22.451129703696925,
+    "ms_idle_ratio": 0.121268447622986,
+    "ap_unique_count": 1.2114041439585708,
+    "ap_unknown_flag": 0.16110727964792815
+  },
+  "sample_count": 300,
+  "decision_low": -0.18234069439135936,
+  "decision_high": 0.17484967041385058
+}
